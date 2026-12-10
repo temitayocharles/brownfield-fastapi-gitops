@@ -24,7 +24,7 @@ TODO: Fill in the registry name after the first image push.
 
 The tools used are Positron, Docker, kubectl, k3d, Argo CD, and Kustomize.
 
-The deploy credential is OIDC, not a stored kubeconfig.
+The workflow pushes the image with its built-in short-lived token, so no long-lived credential is stored anywhere. Argo CD deploys from Git, so the workflow never touches the cluster.
 
 ## 1. Check the pipeline
 
